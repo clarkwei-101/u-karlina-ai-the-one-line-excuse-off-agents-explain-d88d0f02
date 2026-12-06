@@ -1,0 +1,7 @@
+node_modules/
+output/
+.makefun/
+kit/
+transcripts.tar.gz
+keypair.json
+.main.ts.baseline
